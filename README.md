@@ -1,32 +1,31 @@
-# Assalamu Alaikum, and Welcome. 
-Whether you're here to try a tool or just look around, glad to have you.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Md. Mohaimanul Islam (Rifat), Civil and Geotechnical Engineer" src="assets/header-light.svg" width="100%">
+</picture>
 
-I am a civil engineering and media professional in Dhaka, Bangladesh. I make promos, titles and motion graphics, and I build small Windows tools for the parts of that work that should not take
-so long.
+<br>
 
-I am not a programmer by training. I design the tool, decide how it should behave, and
-build it with the help of an AI coding assistant, then test it on real client work before
-sharing it.
+Assalamu Alaikum, and welcome.
 
-## My apps
+I am a civil and geotechnical engineer in Bangladesh, working in materials testing, subsoil investigation and structural diagnostics, and the founder of **[Civilyst](https://civilyst.com)**. I design the tools I wish I had on site and in the office, build them with an AI coding assistant, and test them on real work before I share them.
 
-| App | What it does | |
-|---|---|---|
-| **[HTML2MP4](https://github.com/mohaimanulrifat/HTML2MP4)** | Turns animated HTML pages into MP4 or transparent MOV video, with the page's own sound. Free, Windows. | [Download](https://github.com/mohaimanulrifat/HTML2MP4/releases/latest) |
+### Selected work
 
-More to come. If one of them is useful to you, or is missing something, the suggestion
-forms on each page come straight to me.
+**[Civilyst](https://civilyst.com)** &nbsp;·&nbsp; Free civil engineering tools for Bangladesh, in the browser: BNBC 2020 seismic and wind loads, estimates, land units and more.
 
-## Elsewhere
+**[HTML2MP4](https://github.com/mohaimanulrifat/HTML2MP4)** &nbsp;·&nbsp; Records animated HTML as MP4 or transparent MOV, and turns slide decks into video, PDF or PowerPoint. Free for Windows. [Download](https://github.com/mohaimanulrifat/HTML2MP4/releases/latest)
 
-- LinkedIn: [md-mohaimanul-islam](https://www.linkedin.com/in/md-mohaimanul-islam)
-- Email: mohaimanul.islam@outlook.com
+<br>
 
-<!--
-  How to use this file:
-  1. Make a new repository named exactly  mohaimanulrifat  (the same as your username).
-  2. Tick "Add a README file" and make it public.
-  3. Replace that README with this text and save it.
-  GitHub then shows it at the top of your profile page.
-  When you publish another app, add one row to the table above.
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img alt="Virtue Is Its Own Reward" src="assets/footer-light.svg" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://mohaimanul.civilyst.com">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/md-mohaimanul-islam">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://scholar.google.com/citations?user=IfIF8qIAAAAJ">Google Scholar</a> &nbsp;·&nbsp;
+  <a href="https://orcid.org/0000-0003-4746-2723">ORCID</a> &nbsp;·&nbsp;
+  <a href="mailto:mohaimanul@civilyst.com">mohaimanul@civilyst.com</a>
+</p>
